@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <section class="hero" id="top">
+    <h1><span class="one blend">Happy</span><span class="two blend">Birthday</span></h1>
+    <video id="peonies" src="assets/peonies.mp4" muted autoplay playsinline aria-label="Three peonies blooming in light"></video>
+    <p class="name blend" id="name"></p>
+    <p id="music-note" hidden>♪ tap anywhere for music</p>
+    <a class="down" href="#portrait">Scroll to see yourself ↓</a>
+  </section>
+
+  <section class="portrait" id="portrait">
+    <canvas id="art" tabindex="0" aria-label="Floating portrait made of words. Tap to zoom, drag to move."></canvas>
+    <p class="hint" id="hint">tap to see the magic</p>
+    <p class="caption" id="caption"></p>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <h2 class="reveal">Gallery</h2>
+    <button type="button" class="memories" id="open-memories" aria-haspopup="dialog">
+      <img src="assets/memories.jpg" alt=""><span>▶ Memories</span>
+    </button>
+  </section>
+
+  <section class="wish" id="wish">
+    <div class="ticker" aria-hidden="true"><p id="ticker"></p></div>
+    <img class="backdrop" src="assets/memory.jpg" alt="">
+    <img class="photo" src="assets/memory.jpg" alt="A mirror photo to remember">
+    <video class="bloom left" muted autoplay playsinline aria-hidden="true"></video>
+    <video class="bloom right" muted autoplay playsinline aria-hidden="true"></video>
+    <div class="letter reveal">
+      <h2>Happy Birthday, Deepu! ❤️</h2>
+      <p>Wishing you a day filled with happiness, love, laughter, and beautiful memories. May God bless you with good health, endless success, and all the happiness you deserve. Keep smiling, stay strong, and never change the beautiful person you are. May all your dreams come true, and may this year bring you countless reasons to smile.</p>
+      <p>Enjoy your special day, Deepu! You deserve all the love and happiness in the world. ❤️</p>
+      <p class="last">Many Many Happy Returns of the Day!</p>
+    </div>
+  </section>
+
+  <div class="player" id="player" role="dialog" aria-modal="true" aria-label="Memories" hidden>
+    <video id="memory" src="assets/memories.mp4" muted playsinline loop preload="auto"></video>
+    <button type="button" id="close-memories" aria-label="Close">✕</button>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="assets/photo.js"></script>
+  <script src="assets/portrait.js"></script>
+  <script src="main.js"></script>
+  <script src="music.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>
